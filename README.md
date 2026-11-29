@@ -42,7 +42,7 @@ dependencyResolutionManagement {
 
 // build.gradle.kts
 dependencies {
-    implementation("dev.app8:cloud:0.7.19")
+    implementation("dev.app8:cloud:0.7.20")
 }
 ```
 
